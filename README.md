@@ -41,7 +41,7 @@ PPText lets you focus on *content* using a familiar Markdown-like syntax, then c
 ## Installation
 
 ```bash
-git clone https://github.com/yourname/PPText.git
+git clone https://github.com/sirgudu/PPText.git
 cd PPText
 python -m venv .venv
 .venv\Scripts\activate      # Windows
