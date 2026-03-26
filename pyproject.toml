@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pptext"
+version = "0.1.0"
+description = "Beamer-like PowerPoint generator from simple text markup"
+requires-python = ">=3.8"
+dependencies = [
+    "python-pptx>=0.6.21",
+    "PyYAML>=6.0",
+]
+
+[project.scripts]
+pptext = "pptext.cli:main"

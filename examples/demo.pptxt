@@ -1,0 +1,63 @@
+---
+title: Démo PPText
+author: Votre Nom
+date: 2026-03-26
+# template: chemin/vers/modele.pptx
+---
+
+# PPText
+## Des présentations en toute simplicité
+
+# Introduction
+
+- PPText transforme du **texte simple** en présentations PowerPoint
+- Inspiré de *LaTeX Beamer*, mais sans la complexité
+- Syntaxe Markdown familière
+  - Listes à puces avec indentation
+  - **Gras**, *italique*, `code en ligne`
+  - Images et tableaux
+
+## Fonctionnalités
+
+# Mise en forme du texte
+
+- Du texte **en gras** pour insister
+- Du texte *en italique* pour nuancer
+- Du texte ***gras et italique*** pour les deux
+- Du `code en ligne` pour les termes techniques
+  - Les sous-puces fonctionnent aussi
+    - Même sur plusieurs niveaux
+
+# Exemple de code
+
+```python
+from pptext.parser import parse
+from pptext.generator import generate
+
+doc = parse(open("demo.pptxt").read())
+generate(doc, "demo.pptx")
+```
+
+# Tableaux
+
+| Syntaxe         | Résultat             |
+|-----------------|----------------------|
+| `# Titre`       | Nouvelle diapositive |
+| `## Section`    | En-tête de section   |
+| `- Élément`     | Puce                 |
+| `**gras**`      | **Gras**             |
+| `*italique*`    | *Italique*           |
+
+# Notes du présentateur
+
+Ce texte est visible sur la diapositive.
+
+???
+Ces notes ne sont visibles que par le présentateur.
+Elles apparaissent dans le mode présentateur de PowerPoint.
+Très pratique pour ne rien oublier !
+
+# Merci !
+
+- Documentation : README.md
+- Commande : `pptext demo.pptxt`
